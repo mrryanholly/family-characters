@@ -26,7 +26,8 @@ Public character library and storyboard exported from CreatorBureau.
 ## Files
 
 - `characters.json` — bios, visual details, DNA blocks, portrait URLs and prompts
+- `characters/<name>.json` — one versioned profile per character, updated automatically
 - `storyboard.json` — ordered scenes with the cast assigned to each
 - `portraits/` — Pixar-style portraits for every character that has one
 
-_Generated 2026-12-22T19:12:44.966Z · 5 characters · 4 scenes._
+_Generated 2026-12-22T19:17:58.629Z · 5 characters · 4 scenes._
