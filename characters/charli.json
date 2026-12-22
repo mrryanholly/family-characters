@@ -1,0 +1,17 @@
+{
+  "name": "Charli",
+  "role": "Adult lead",
+  "bio": "One of the three adults at the centre of the family cast. Warm, quick to laugh, usually the one holding the room together.",
+  "visual_details": "Adult woman in her thirties, shoulder-length brown hair, soft features, casual knit sweater in muted teal. Warm and open expression.",
+  "dna_block": "CHARLI — adult family cast member. Human adult, one of the three adults in the family cast. Identity is locked from the family reference photos attached to this project; keep face, hair, build and wardrobe consistent across every shot.",
+  "locked": false,
+  "portrait_url": "https://media.base44.com/images/public/69faac375cccaff63b948b10/b8211c389e07d15415aac2827b1a36b7_generated_image.png",
+  "pixar_prompt": "Pixar-style 3D animated character portrait, appealing expressive face, soft cinematic studio lighting, warm teal-and-violet color grade, shallow depth of field, subject centred, plain deep-charcoal studio background, ultra detailed, no text, no watermark. Character: Charli, an adult woman in her thirties with shoulder-length brown hair, soft friendly features, wearing a casual knit sweater in muted teal. Warm, grounded, quietly funny.",
+  "assets": [],
+  "version": {
+    "revision": 1,
+    "updated_at": "2026-12-22T19:16:39.639Z",
+    "updated_by": "mrryanholly@gmail.com",
+    "sha256": "f07e3abe493bc6a129b06bf914e189a8692b076d5262bea43cafd62eb75dc870"
+  }
+}
