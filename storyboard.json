@@ -1,0 +1,71 @@
+[
+  {
+    "order": 1,
+    "title": "The Great Doorway Inspection",
+    "action": "Fiona barrels through the kitchen doorway first, then skids to a dignified stop as if she meant to do it. Walter follows at a leisurely hop and settles beside her.",
+    "dialogue": "Rose: The hallway inspector has arrived. Charli: And her very patient assistant.",
+    "location": "Kitchen doorway",
+    "camera": "Low tracking shot following Fiona through the doorway, then a gentle pan to Walter.",
+    "lighting": "Soft morning sunlight spills across the floor, with warm highlights on the pets.",
+    "duration_sec": 5,
+    "characters": [
+      "Fiona",
+      "Walter",
+      "Charli",
+      "Rose"
+    ],
+    "status": "boarded"
+  },
+  {
+    "order": 2,
+    "title": "A Very Important Cushion",
+    "action": "Ryan lowers a cushion to the floor for Walter. Fiona promptly sits on it instead, looking pleased; Walter calmly chooses the cushion beside it.",
+    "dialogue": "Ryan: I made room for everyone. Rose: Fiona has redefined everyone.",
+    "location": "Living room",
+    "camera": "Medium shot at pet height; slow push in as Fiona claims the cushion.",
+    "lighting": "Cozy window light with a soft golden glow from a nearby lamp.",
+    "duration_sec": 6,
+    "characters": [
+      "Ryan",
+      "Fiona",
+      "Walter",
+      "Rose"
+    ],
+    "status": "boarded"
+  },
+  {
+    "order": 3,
+    "title": "The Treat Negotiation",
+    "action": "Charli holds up one treat. Fiona sits with theatrical urgency while Walter remains perfectly still. Charli breaks the treat in two and gives each pet a piece.",
+    "dialogue": "Charli: One for each of you. Fiona: (A hopeful snort.) Rose: She accepts your terms.",
+    "location": "Living room rug",
+    "camera": "Close-up on the treat, then tilt down to Fiona’s eager face and Walter’s calm gaze.",
+    "lighting": "Warm afternoon light, soft and inviting, with gentle shadows on the rug.",
+    "duration_sec": 5,
+    "characters": [
+      "Charli",
+      "Fiona",
+      "Walter",
+      "Rose"
+    ],
+    "status": "boarded"
+  },
+  {
+    "order": 4,
+    "title": "The Family Pile-Up",
+    "action": "Ryan sits on the rug, and Charli and Rose join him. Fiona wedges herself into the middle; Walter settles beside Ryan’s knee as everyone relaxes together.",
+    "dialogue": "Ryan: I think we’ve all found our place. Rose: Some of us found two places.",
+    "location": "Living room",
+    "camera": "Wide shot slowly easing closer into the cozy group, ending at pet height.",
+    "lighting": "Late-day amber light fills the room, softened by a warm table lamp.",
+    "duration_sec": 7,
+    "characters": [
+      "Ryan",
+      "Charli",
+      "Rose",
+      "Fiona",
+      "Walter"
+    ],
+    "status": "boarded"
+  }
+]
