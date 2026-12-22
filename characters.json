@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Charli",
+    "role": "Adult lead",
+    "bio": "One of the three adults at the centre of the family cast. Warm, quick to laugh, usually the one holding the room together.",
+    "visual_details": "Adult woman in her thirties, shoulder-length brown hair, soft features, casual knit sweater in muted teal. Warm and open expression.",
+    "dna_block": "CHARLI — adult family cast member. Human adult, one of the three adults in the family cast. Identity is locked from the family reference photos attached to this project; keep face, hair, build and wardrobe consistent across every shot.",
+    "locked": false,
+    "portrait_url": "https://media.base44.com/images/public/69faac375cccaff63b948b10/b8211c389e07d15415aac2827b1a36b7_generated_image.png",
+    "pixar_prompt": "Pixar-style 3D animated character portrait, appealing expressive face, soft cinematic studio lighting, warm teal-and-violet color grade, shallow depth of field, subject centred, plain deep-charcoal studio background, ultra detailed, no text, no watermark. Character: Charli, an adult woman in her thirties with shoulder-length brown hair, soft friendly features, wearing a casual knit sweater in muted teal. Warm, grounded, quietly funny.",
+    "assets": []
+  },
+  {
+    "name": "Rose",
+    "role": "Adult lead",
+    "bio": "Adult lead with a dry sense of humour. Notices everything and says the thing everyone else was thinking.",
+    "visual_details": "Adult woman in her thirties, auburn hair in a loose bun, freckles, denim shirt over a cream tee. Sharp, amused expression.",
+    "dna_block": "ROSE — adult family cast member. Human adult, one of the three adults in the family cast. Identity is locked from the family reference photos attached to this project; keep face, hair, build and wardrobe consistent across every shot.",
+    "locked": false,
+    "portrait_url": "https://media.base44.com/images/public/69faac375cccaff63b948b10/55d3cdc4ed977cdbcf8e06a67cea571f_generated_image.png",
+    "pixar_prompt": "Pixar-style 3D animated character portrait, appealing expressive face, soft cinematic studio lighting, warm teal-and-violet color grade, shallow depth of field, subject centred, plain deep-charcoal studio background, ultra detailed, no text, no watermark. Character: Rose, an adult woman in her thirties with auburn hair in a loose bun, light freckles, wearing a denim shirt over a cream tee. Dry, amused, observant.",
+    "assets": []
+  },
+  {
+    "name": "Ryan",
+    "role": "Adult lead",
+    "bio": "Adult lead, the steady one. Patient, practical, and the first to get down on the floor with the pets.",
+    "visual_details": "Adult man in his thirties, short dark hair, trimmed beard, grey henley. Calm, kind expression.",
+    "dna_block": "RYAN — adult family cast member. Human adult, one of the three adults in the family cast. Identity is locked from the family reference photos attached to this project; keep face, hair, build and wardrobe consistent across every shot.",
+    "locked": false,
+    "portrait_url": "https://media.base44.com/images/public/69faac375cccaff63b948b10/005dd22190c685ad109a8b63e523aa93_generated_image.png",
+    "pixar_prompt": "Pixar-style 3D animated character portrait, appealing expressive face, soft cinematic studio lighting, warm teal-and-violet color grade, shallow depth of field, subject centred, plain deep-charcoal studio background, ultra detailed, no text, no watermark. Character: Ryan, an adult man in his thirties with short dark hair and a trimmed beard, wearing a grey henley. Steady, kind, relaxed.",
+    "assets": []
+  },
+  {
+    "name": "Fiona",
+    "role": "Family pet",
+    "bio": "The Frenchie. Runs the household with total confidence and comedic timing. First through every doorway.",
+    "visual_details": "Stocky French Bulldog, fawn coat with black mask, large upright bat ears, short flat muzzle, broad chest, short tail.",
+    "dna_block": "FIONA — the Frenchie. French Bulldog, stocky compact build, large upright bat ears, short flat muzzle, broad chest, short tail. Expressive, confident, comedic timing. Breed silhouette and markings stay identical in every shot.",
+    "locked": false,
+    "portrait_url": "https://media.base44.com/images/public/69faac375cccaff63b948b10/8454323c37d5cfbb1d8fc5ba9378a62a_generated_image.png",
+    "pixar_prompt": "Pixar-style 3D animated character portrait, appealing expressive face, soft cinematic studio lighting, warm teal-and-violet color grade, shallow depth of field, subject centred, plain deep-charcoal studio background, ultra detailed, no text, no watermark. Character: Fiona, a stocky French Bulldog with a fawn coat, black mask, huge upright bat ears, short flat muzzle and broad chest. Confident, comical, alert.",
+    "assets": []
+  },
+  {
+    "name": "Walter",
+    "role": "Family pet",
+    "bio": "The Holland Lop. Calm, dignified and completely unbothered by the chaos around him. Fiona’s quiet partner in every scene.",
+    "visual_details": "White Holland Lop with a grey fractal pattern branching across the back, grey eyes, white muzzle and nose, two grey mustache dots, long lop ears hanging beside the face. Compact rounded body.",
+    "dna_block": "WALTER — Holland Lop rabbit. White coat with a grey fractalized pattern across his back: branching, crackled grey fractals spreading over the saddle and shoulders. Grey eyes. White muzzle and white nose. Grey and white mustache markings under the nose, with two small grey dots forming the mustache. Long soft lop ears that hang down beside the face. Compact rounded body, calm and dignified expression. Pattern, eye colour and mustache dots stay identical in every shot.",
+    "locked": true,
+    "portrait_url": null,
+    "pixar_prompt": null,
+    "assets": []
+  }
+]
