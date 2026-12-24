@@ -7,5 +7,11 @@
   "locked": false,
   "portrait_url": "https://media.base44.com/images/public/69faac375cccaff63b948b10/8454323c37d5cfbb1d8fc5ba9378a62a_generated_image.png",
   "pixar_prompt": "Pixar-style 3D animated character portrait, appealing expressive face, soft cinematic studio lighting, warm teal-and-violet color grade, shallow depth of field, subject centred, plain deep-charcoal studio background, ultra detailed, no text, no watermark. Character: Fiona, a stocky French Bulldog with a fawn coat, black mask, huge upright bat ears, short flat muzzle and broad chest. Confident, comical, alert.",
-  "assets": []
+  "assets": [],
+  "version": {
+    "revision": 1,
+    "updated_at": "2026-12-24T02:09:14.849Z",
+    "updated_by": "mrryanholly@gmail.com",
+    "sha256": "64f4c8e32c14ecbaa198584b45eec149bc07429fc17030324a9f56ed5c4ab3a8"
+  }
 }
